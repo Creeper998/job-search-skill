@@ -1,0 +1,264 @@
+/* Minimalist Monochrome Single-Column A4 Resume Stylesheet */
+@page {
+  size: A4;
+  margin: 12.5mm 14.5mm 12.5mm 14.5mm;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #ffffff;
+  color: #262626;
+  font-family: "PingFang SC", "Hiragino Sans GB", "Noto Sans CJK SC", "Microsoft YaHei", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  font-size: 9.15pt;
+  line-height: 1.50;
+  -webkit-print-color-adjust: exact;
+  print-color-adjust: exact;
+}
+
+html[lang="en"], html[lang="en"] body {
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 8.9pt;
+  line-height: 1.44;
+}
+
+.resume {
+  max-width: 100%;
+}
+
+/* Header Block — Minimalist Monochrome */
+.doc-header {
+  margin-bottom: 8px;
+  padding-bottom: 4px;
+}
+
+.doc-header h1 {
+  margin: 0 0 4px 0;
+  font-size: 20pt;
+  font-weight: 700;
+  letter-spacing: 0.8px;
+  color: #111827;
+  line-height: 1.15;
+}
+
+.header-subtitle {
+  margin: 0 0 3px 0;
+  font-size: 9.4pt;
+  font-weight: 600;
+  color: #4B5563;
+}
+
+.header-contact {
+  margin: 0;
+  font-size: 8.6pt;
+  color: #374151;
+}
+
+.header-contact a {
+  color: #374151;
+  text-decoration: none;
+}
+
+/* Section Headers — Clean Bottom Rule, Zero Background Fill */
+h2 {
+  margin: 11px 0 6px 0;
+  padding: 0 0 3.5px 0;
+  background: transparent;
+  border-bottom: 1px solid #D1D5DB;
+  color: #111827;
+  font-size: 10.4pt;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* Entry Header Flex: [Title  Role] ... [Date] */
+.entry-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  margin: 7px 0 2.5px 0;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+.entry-main {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.entry-date {
+  font-size: 8.8pt;
+  font-weight: 500;
+  color: #6B7280;
+  white-space: nowrap;
+  flex-shrink: 0;
+  font-variant-numeric: tabular-nums;
+}
+
+.entry-org {
+  font-size: 9.6pt;
+  font-weight: 700;
+  color: #111827;
+}
+
+.entry-role {
+  font-size: 9pt;
+  font-weight: 600;
+  color: #4B5563;
+}
+
+/* Standalone H3 (e.g. Personal Project Title) */
+h3 {
+  margin: 6px 0 2.5px 0;
+  font-size: 9.5pt;
+  font-weight: 700;
+  color: #111827;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* Sub-module Titles */
+h4 {
+  margin: 6px 0 2px 0;
+  font-size: 9.1pt;
+  font-weight: 700;
+  color: #111827;
+  line-height: 1.3;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+h5 {
+  margin: 4.5px 0 1.5px 0;
+  padding-left: 6px;
+  border-left: 2px solid #9CA3AF;
+  font-size: 8.85pt;
+  font-weight: 700;
+  color: #374151;
+  line-height: 1.3;
+  page-break-after: avoid;
+  break-after: avoid;
+}
+
+/* Role / Project Summary Paragraph */
+.role-summary {
+  margin: 1.5px 0 3px 0;
+  color: #374151;
+  font-size: 8.95pt;
+}
+
+/* Tech Keywords Footer Per Project */
+.tech-keywords {
+  margin: 2px 0 5.5px 0;
+  color: #4B5563;
+  font-size: 8.6pt;
+  line-height: 1.4;
+  page-break-before: avoid;
+  break-before: avoid;
+}
+
+.tech-keywords strong {
+  color: #1F2937;
+  font-weight: 600;
+}
+
+/* Skills Clean 2-Column Alignment */
+.skill-row {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin: 2px 0;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+.skill-label {
+  flex: 0 0 110px;
+  font-weight: 700;
+  color: #111827;
+  font-size: 8.95pt;
+}
+
+html[lang="en"] .skill-label {
+  flex: 0 0 132px;
+}
+
+.skill-value {
+  flex: 1;
+  color: #262626;
+}
+
+/* Education Details */
+.edu-header {
+  margin-top: 3px;
+  margin-bottom: 2px;
+}
+
+.edu-detail {
+  margin: 0;
+  font-size: 8.8pt;
+  color: #4B5563;
+}
+
+/* Bullet Lists */
+ul {
+  margin: 2px 0 4px 0;
+  padding-left: 14px;
+  list-style-type: none;
+}
+
+li {
+  position: relative;
+  margin: 2.6px 0;
+  padding-left: 2px;
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
+
+li::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 0.62em;
+  width: 3.2px;
+  height: 3.2px;
+  border-radius: 50%;
+  background: #4B5563;
+}
+
+li strong {
+  color: #111827;
+  font-weight: 600;
+}
+
+/* Keep Clean Editorial Text Without Code Pills */
+code {
+  font-family: inherit;
+  font-size: inherit;
+  background: transparent;
+  color: inherit;
+  padding: 0;
+}
+
+a {
+  color: #374151;
+  text-decoration: none;
+}
+
+p {
+  margin: 2px 0 4px 0;
+}
+
+h2, h3, h4, h5, .entry-header {
+  break-inside: avoid;
+  page-break-inside: avoid;
+}
